@@ -1,7 +1,7 @@
 # Install for chrome - without chrome webstore
 working at 03/2022<br />
 10 step required ~ 5 minutes of your time.<br />
-one wrong point of this method is that you will not receive extension updates.<br />
+one wrong point of this method is that you will not receive carbonalyser updates.<br />
 
 ### Download the source
 #### Download the [latest source code](https://github.com/AAABBBCCCAAAA/Carbonalyser/archive/refs/tags/1.2.10.zip) from [github release](https://github.com/AAABBBCCCAAAA/Carbonalyser/releases).

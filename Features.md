@@ -1,9 +1,6 @@
 
-# Run analysis / Stop analysis
-run or stop the measuring of data volume travelling through the Internet browser. Results shown in the pop-up window are calculated for the cumulated running time.
-
-# Reset data
-erase measures and calculations made during the running time to reset the analysis to zero.
+# Control analysis
+Start, stop, reset analysis.
 
 # Chart area
 <br />
@@ -25,3 +22,8 @@ Allow to choose the electrical mix to apply in the calculations of GHG emissions
 ![image](https://user-images.githubusercontent.com/97546053/159998633-8272a23e-8963-4e1e-a506-968132a7dff8.png)
 
 Display custom stats on user surf.
+
+# Settings screen
+<p align="center"><img src="https://user-images.githubusercontent.com/97546053/160000424-c20854d0-0d9c-4626-b520-e5ab2c530a25.png" width="800" /><br />
+Contol how do analysis should run.
+</p>

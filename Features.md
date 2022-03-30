@@ -29,6 +29,14 @@ Control how do analysis should run.
 </p>
 
 # Sites efficiency
-<p align="center"><img src="https://user-images.githubusercontent.com/97546053/160898453-d56b5993-b7d5-454b-aa79-ee14e53e5412.png" width="800" /><br />
+
 Show you how much a site is efficient (those results are produced with one minute of navigation on each site with a regular usage).
-</p>
+
+|<img src="https://user-images.githubusercontent.com/97546053/160898453-d56b5993-b7d5-454b-aa79-ee14e53e5412.png" width="800" />||
+|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+
+
+|<img src="https://user-images.githubusercontent.com/97546053/160911009-125127f1-b0aa-4df7-b28a-cd21ebbd39a8.png" width="800" />|<img src="https://user-images.githubusercontent.com/97546053/160911542-8f121327-21ec-4f10-a0d2-c7129436f6e3.png" width="800"/>|
+|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+
+For instance here we see that ```fr.wikipedia.org``` got the better site efficiency (see right chart).

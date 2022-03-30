@@ -25,5 +25,10 @@ Display custom stats on user surf.
 
 # Settings screen
 <p align="center"><img src="https://user-images.githubusercontent.com/97546053/160000424-c20854d0-0d9c-4626-b520-e5ab2c530a25.png" width="800" /><br />
-Contol how do analysis should run.
+Control how do analysis should run.
+</p>
+
+# Sites efficiency
+<p align="center"><img src="https://user-images.githubusercontent.com/97546053/160898453-d56b5993-b7d5-454b-aa79-ee14e53e5412.png" width="800" /><br />
+Show you how much a site is efficient (those results are produced with one minute of navigation on each site with a regular usage).
 </p>

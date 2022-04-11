@@ -1,8 +1,8 @@
 # Estimate your electricity consumption
-This [article](https://fr.metrotime.be/actualite/le-cout-energetique-dune-recherche-google) states that one search on google should consume 0.0003 kWh.<br />
+This [article](https://fr.metrotime.be/actualite/le-cout-energetique-dune-recherche-google) ([also on time magazine](https://techland.time.com/2011/09/09/6-things-youd-never-guess-about-googles-energy-use/)) states that one search on google should consume 0.0003 kWh.<br />
 With our model we got pretty much the same has shown below:<br />
 <img src="https://user-images.githubusercontent.com/97546053/162810963-da83166c-4a91-4c9e-be92-2bc401f40324.png" />
-We got 0.00015 kWh (0.15 Wh) for one single google search, so we are pretty surprisingly accurate.
+We got 0.00015 kWh (0.15 Wh) for one single google search.
 
 
 # Compare sites using efficiency (attention time/byte)

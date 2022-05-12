@@ -1,3 +1,12 @@
+<br />
+<br />
+
+_**Support for chrome browser has been dismissed, this guide still valid but not for latest version of carbonalyser.**_
+
+<br />
+<br />
+
+
 # Install for chrome - without chrome webstore
 working at 03/2022<br />
 10 step required ~ 5 minutes of your time.<br />

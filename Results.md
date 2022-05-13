@@ -22,9 +22,10 @@ This article on [cnrs fr](https://lejournal.cnrs.fr/articles/numerique-le-grand-
 |---|
 
 ### Dailymotion videos
-10 minutes on 480p dailymotion video gives 25Wh
-|<img src="https://user-images.githubusercontent.com/97546053/168143389-b5c2e3df-d0b0-4cf3-9f3c-281188375f73.png" width="200px" /> |
-|---|
+
+|<img src="https://user-images.githubusercontent.com/97546053/168143389-b5c2e3df-d0b0-4cf3-9f3c-281188375f73.png" width="200px" /> |<img src="https://user-images.githubusercontent.com/97546053/168335555-e08f986e-7326-40a0-b8d2-962ef5affdb6.png" width="200px" />|
+|:-------------:|:---------------:|
+|10 minutes on 480p dailymotion video gives 25Wh|10 minutes on 1080p dailymotion video gives 119Wh|
 
 ## Compare sites using efficiency (attention time/byte)
 <p align="center">

@@ -16,11 +16,15 @@ This article on [cnrs fr](https://lejournal.cnrs.fr/articles/numerique-le-grand-
 |<img src="https://user-images.githubusercontent.com/97546053/168138759-57c514cc-de91-46c7-bfac-e25e3166979e.png" width="200px" /> | <img src="https://user-images.githubusercontent.com/97546053/168138764-76ba9887-3b8a-4d64-9ce1-90c0a8c2afc6.png" width="200px" />|
 |---|---|
 
+10 minutes on 1080p youtube video gives 84Wh (shift project found between 40Wh and 200Wh).
+
+|<img src="https://user-images.githubusercontent.com/97546053/168334632-d2c2f1cb-eee8-493a-bdd0-442eba7ca698.png" width="200px" /> |
+|---|
+
 ### Dailymotion videos
 10 minutes on 480p dailymotion video gives 25Wh
 |<img src="https://user-images.githubusercontent.com/97546053/168143389-b5c2e3df-d0b0-4cf3-9f3c-281188375f73.png" width="200px" /> |
 |---|
-
 
 ## Compare sites using efficiency (attention time/byte)
 <p align="center">

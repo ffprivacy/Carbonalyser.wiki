@@ -20,7 +20,7 @@ Allow to choose the electrical mix to apply in the calculations of GHG emissions
 Display custom stats on user surf.
 
 ## Settings screen
-<p align="center"><img src="https://user-images.githubusercontent.com/97546053/160000424-c20854d0-0d9c-4626-b520-e5ab2c530a25.png" width="800" /><br />
+<p align="center"><img src="https://user-images.githubusercontent.com/97546053/174389383-264489e6-76d7-49e5-9774-55a339b72a9d.png" width="800" /><br />
 Control how do analysis should run.
 </p>
 

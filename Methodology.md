@@ -1,7 +1,7 @@
 ## Condition of use
-This analyser is accurate only on sites which use a centralized architecture.<br />
-For instance : youtube, google.<br />
-Example of sites on which carbonalyser is not applicable : peertube.fr
+This analyser is designed to measure websites it works as long as architecture is a client/server model.<br />
+For instance : youtube, google, peertube.fr.<br />
+peertube is still applicable, decentralized but still client server model.<br />
 
 ## Methodology
 To produce results:

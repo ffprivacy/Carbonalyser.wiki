@@ -8,4 +8,5 @@ To produce results:
 - carbonalyser measure amount of bytes that travel as you browse
 - measure time that you spend on computer and convert to electricity
 - measure attention time of user by site
-- fetch carbon intensity factor directly on a trusted source for instance https://carbonintensity.org.uk/
+- fetch carbon intensity factor directly on a trusted source (for instance https://carbonintensity.org.uk/)
+- your current location

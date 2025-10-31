@@ -35,6 +35,6 @@ This article on [cnrs fr](https://lejournal.cnrs.fr/articles/numerique-le-grand-
 
 </p>
 <br />
-This chart show the amount of time spendt during a one minute navigation on each sites. <br />
+This chart show the amount of time spent during a one minute navigation on each sites. <br />
 The higher bars are, the higher efficiency is, the lower electricity is consumed linked to your activity.
 </p>

@@ -1,19 +1,10 @@
-<br />
-<br />
-
-_**Support for chrome browser has been dismissed, this guide still valid but not for latest version of carbonalyser.**_
-
-<br />
-<br />
-
-
 # Install for chrome - without chrome webstore
 working at 03/2022<br />
 10 step required ~ 5 minutes of your time.<br />
 one wrong point of this method is that you will not receive carbonalyser updates.<br />
 
 ### Download the source
-#### Download the [latest source code](https://github.com/AAABBBCCCAAAA/Carbonalyser/archive/refs/tags/1.2.10.zip) from [github release](https://github.com/AAABBBCCCAAAA/Carbonalyser/releases).
+#### Download the [latest source code](https://codeload.github.com/ffprivacy/Carbonalyser/zip/refs/heads/master) from [github release](https://github.com/ffprivacy/Carbonalyser/releases).
 ![Image 4](https://user-images.githubusercontent.com/97546053/156238861-aab563d7-5533-4446-9ac7-e6c76b03690c.png)
 #### Put it in download folder
 ![Image 5](https://user-images.githubusercontent.com/97546053/156239003-b44a8c8f-a776-4a53-a9ed-5f57e2294767.png)
@@ -33,6 +24,3 @@ one wrong point of this method is that you will not receive carbonalyser updates
 ![Image 9](https://user-images.githubusercontent.com/97546053/156239753-ddff265e-9458-4864-aaa6-932e8900fff0.png)
 #### Extension is now loaded
 ![Image 11](https://user-images.githubusercontent.com/97546053/156239940-9fb4a3a8-2627-4f91-8bad-0bf349b17b78.png)
-#### Finally disable developer mode
-![Image 13](https://user-images.githubusercontent.com/97546053/156240005-a8fbbd6f-d0df-49ba-9170-8a0be9e27c67.png)
-
